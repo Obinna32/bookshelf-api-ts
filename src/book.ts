@@ -24,7 +24,7 @@ function formatRating(book: Book): string {
     if (book.rating === undefined){
         return `${book.title}: not rated yet`;
     }
-    return `${book.title}: ${book.rating?.toFixed(1)} stars`
+    return `${book.title}: ${book.rating.toFixed(1)} stars`
 }
 
 console.log(getByStatus(books, "reading"));
